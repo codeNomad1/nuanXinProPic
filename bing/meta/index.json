@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25 21:50:59",
+  "generatedAt": "2026-12-26 20:40:59",
   "series": "bing",
   "seriesName": "Bing 每日",
-  "total": 2767,
+  "total": 2768,
   "years": [
     {
       "year": 2026,
-      "count": 357,
+      "count": 358,
       "file": "2026.json"
     },
     {
